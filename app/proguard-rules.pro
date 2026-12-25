@@ -1,0 +1,1 @@
+# Tiaoy release keeps the default optimized rules; no reflection-based code.
